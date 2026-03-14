@@ -1,15 +1,12 @@
-# Python 多线程
+# Python threading
 
 ## 启动
 
 ```bash
-python threading_demo.py
+python python-threading-demo/*.py
 ```
 
-## 线程
+## 教程
 
-```python
-thread = threading.Thread(target=func, args=(arg,))
-thread.start()
-thread.join()
-```
+Python threading 示例。
+
